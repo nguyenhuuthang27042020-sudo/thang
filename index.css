@@ -1,0 +1,48 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    background-color: skyblue;
+    height: 100px;
+}
+header h1{
+    color: white;
+    font-size: 36px;
+    padding: 5px;
+}
+nav{
+    height: 50px;
+    background-color:skyblue;
+    display: flex;
+    gap: 50px;
+}
+nav a{
+    color: blue;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav a:hover{
+    background-color: yellow;
+    color: orange;
+    padding: 5px;
+}
+main{
+    background-image: url(../Image/biatrangchu.jfif);
+    height: 450px;
+    padding: 60px;
+}
+main h1{
+    font-size: 36px;
+}
+main p {
+    font-size: 24px;
+}
+footer{
+    height: 55px;
+    background-color: blue;
+    display: flex;
+}
+footer p{
+    color: white;
+    font-size: 16px;
+}
